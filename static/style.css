@@ -1,0 +1,167 @@
+/* Variables y Reset Básico */
+:root {
+    --color-primary: #333; 
+    --color-secondary: #555; 
+    --color-border: #ddd; 
+    --color-accent: #007bff; 
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Arial', sans-serif; 
+    background-color: #fff; 
+    color: var(--color-primary);
+    padding: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+    text-align: center;
+    font-weight: 300; /* Ligero */
+}
+
+h2 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    font-weight: 400;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: 10px;
+}
+
+h3 {
+    font-size: 1.4rem;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+/* Contenedores de Sección */
+section {
+    background-color: #fff;
+    border: 1px solid var(--color-border);
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); 
+}
+
+/* Formularios y Campos */
+form label {
+    display: inline-block;
+    width: 120px;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+form input[type="text"],
+form input[type="number"] {
+    width: calc(100% - 130px);
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid var(--color-border);
+    border-radius: 3px;
+    font-size: 1rem;
+}
+
+form input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+form br {
+    display: none; 
+}
+
+form div {
+    margin-bottom: 15px;
+}
+
+/* Botones */
+button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s, opacity 0.2s;
+    margin-right: 10px;
+}
+
+/* Botón de Submit (Agregar/Actualizar) */
+button[type="submit"] {
+    background-color: var(--color-accent);
+    color: white;
+}
+
+button[type="submit"]:hover {
+    opacity: 0.9;
+}
+
+/* Botón de Limpiar Formulario */
+button[type="button"] {
+    background-color: #f0f0f0;
+    color: var(--color-secondary);
+}
+
+button[type="button"]:hover {
+    background-color: #e0e0e0;
+}
+
+
+/* Estilo para los botones en la lista (Eliminar/Editar) */
+#lista-celulares button,
+#lista-clientes button,
+#lista-proveedores button {
+    font-size: 0.8rem;
+    padding: 5px 8px;
+    margin-left: 5px;
+}
+
+/* Botón Editar (Segundo botón) */
+#lista-celulares button:nth-of-type(2),
+#lista-clientes button:nth-of-type(2),
+#lista-proveedores button:nth-of-type(2) {
+    background-color: #f0f0f0;
+    color: var(--color-secondary);
+}
+
+/* Botón Eliminar (Primer botón) */
+#lista-celulares button:nth-of-type(1),
+#lista-clientes button:nth-of-type(1),
+#lista-proveedores button:nth-of-type(1) {
+    background-color: #f8d7da; 
+    color: #721c24; 
+}
+
+#lista-celulares button:nth-of-type(1):hover,
+#lista-clientes button:nth-of-type(1):hover,
+#lista-proveedores button:nth-of-type(1):hover {
+    background-color: #f5c6cb;
+}
+
+
+ul {
+    list-style: none; 
+    padding-left: 0;
+    margin-bottom: 20px;
+}
+
+ul li {
+    padding: 10px;
+    border-bottom: 1px dashed var(--color-border);
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    word-break: break-all; 
+}
+
+ul li:last-child {
+    border-bottom: none;
+}

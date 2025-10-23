@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Gestión Minimalista</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <h1>Sistema de Gestión de Inventario, Clientes y Proveedores</h1>
+
+    <section>
+        <h2>Gestión de Celulares</h2>
+        <ul id="lista-celulares"></ul>
+
+        <h3>Formulario de Celulares:</h3>
+        <form id="form-celular">
+            <div>
+                <label for="celular-id">ID:</label>
+                <input type="text" id="celular-id" name="id" required>
+            </div>
+            <div>
+                <label for="celular-marca">Marca:</label>
+                <input type="text" id="celular-marca" name="marca" required>
+            </div>
+            <div>
+                <label for="celular-referencia">Referencia:</label>
+                <input type="text" id="celular-referencia" name="referencia">
+            </div>
+
+            <button type="submit" id="btn-submit-celular">Agregar Celular</button>
+            <button type="button" onclick="resetFormulario('celular')">Limpiar</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Gestión de Clientes</h2>
+        <ul id="lista-clientes"></ul>
+
+        <h3>Formulario de Clientes:</h3>
+        <form id="form-cliente">
+            <div>
+                <label for="cliente-id">ID:</label>
+                <input type="text" id="cliente-id" name="id" required>
+            </div>
+            <div>
+                <label for="cliente-nombre">Nombre:</label>
+                <input type="text" id="cliente-nombre" name="nombre" required>
+            </div>
+            <div>
+                <label for="cliente-direccion">Dirección:</label>
+                <input type="text" id="cliente-direccion" name="direccion">
+            </div>
+            <div>
+                <label for="cliente-celular">Celular:</label>
+                <input type="number" id="cliente-celular" name="celular" required>
+            </div>
+
+            <button type="submit" id="btn-submit-cliente">Agregar Cliente</button>
+            <button type="button" onclick="resetFormulario('cliente')">Limpiar</button>
+        </form>
+    </section>
+
+    <section>
+        <h2>Gestión de Proveedores</h2>
+        <ul id="lista-proveedores"></ul>
+
+        <h3>Formulario de Proveedores:</h3>
+        <form id="form-proveedor">
+            <div>
+                <label for="proveedor-id">ID:</label>
+                <input type="text" id="proveedor-id" name="id" required>
+            </div>
+            <div>
+                <label for="proveedor-nombre">Nombre:</label>
+                <input type="text" id="proveedor-nombre" name="nombre" required>
+            </div>
+            <div>
+                <label for="proveedor-contacto">Contacto:</label>
+                <input type="number" id="proveedor-contacto" name="contacto" required>
+            </div>
+            <div>
+                <label for="proveedor-activo">Activo:</label>
+                <input type="checkbox" id="proveedor-activo" name="activo" checked>
+            </div>
+
+            <button type="submit" id="btn-submit-proveedor">Agregar Proveedor</button>
+            <button type="button" onclick="resetFormulario('proveedor')">Limpiar</button>
+        </form>
+    </section>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
